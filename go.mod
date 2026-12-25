@@ -1,6 +1,6 @@
 module github.com/davidborzek/promtag
 
-go 1.26.12
+go 1.27.5
 
 require (
 	github.com/docker/docker v28.5.2+incompatible
