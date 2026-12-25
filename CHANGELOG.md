@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2](https://github.com/davidborzek/promtag/compare/v0.1.1...v0.1.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* bump go toolchain to 1.26.12 ([#26](https://github.com/davidborzek/promtag/issues/26)) ([70af0f8](https://github.com/davidborzek/promtag/commit/70af0f827b0c6664a767610ea753ea9270606764))
+* **deps:** update module github.com/moby/moby/api to v1.56.1 ([#16](https://github.com/davidborzek/promtag/issues/16)) ([1ed33e1](https://github.com/davidborzek/promtag/commit/1ed33e10f15878fc9452e0b903a31622fc9a0606))
+* **deps:** update module github.com/moby/moby/api to v1.57.0 ([#22](https://github.com/davidborzek/promtag/issues/22)) ([63641d0](https://github.com/davidborzek/promtag/commit/63641d0b634d9c76b308b9830d67cef94cb8ff33))
+* **deps:** update module github.com/prometheus/client_golang to v1.25.0 ([#19](https://github.com/davidborzek/promtag/issues/19)) ([df9e7c1](https://github.com/davidborzek/promtag/commit/df9e7c148e5dca4b070c190027615077b9901777))
+* **deps:** update module github.com/testcontainers/testcontainers-go to v0.45.0 ([#21](https://github.com/davidborzek/promtag/issues/21)) ([38982b5](https://github.com/davidborzek/promtag/commit/38982b57ef2e5332e7a186671526221bd31ded87))
+* **deps:** update module github.com/urfave/cli/v3 to v3.14.0 ([#18](https://github.com/davidborzek/promtag/issues/18)) ([bc14b52](https://github.com/davidborzek/promtag/commit/bc14b525ee017541d894eae1b57e0a0f56dd8c3e))
+* **deps:** update module github.com/urfave/cli/v3 to v3.15.0 ([#24](https://github.com/davidborzek/promtag/issues/24)) ([c42d33d](https://github.com/davidborzek/promtag/commit/c42d33d44938a7e343cffa112ac406434718ff8f))
+* use go 1.27 in nix dev shell ([#28](https://github.com/davidborzek/promtag/issues/28)) ([66d6a13](https://github.com/davidborzek/promtag/commit/66d6a1312f27feaadf4b808461e6bf9da5e74099))
+
 ## [0.1.1](https://github.com/davidborzek/promtag/compare/v0.1.0...v0.1.1) (2026-09-20)
 
 
