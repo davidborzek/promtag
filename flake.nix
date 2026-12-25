@@ -25,7 +25,7 @@
           # go.mod-pinned Go, lint via golangci-lint, vuln via govulncheck.
           default = pkgs.mkShell {
             packages = with pkgs; [
-              go_1_26
+              go_1_27
               golangci-lint
               govulncheck
             ];
