@@ -7,7 +7,7 @@ require (
 	github.com/moby/moby/api v1.57.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/testcontainers/testcontainers-go v0.45.0
-	github.com/urfave/cli/v3 v3.16.3
+	github.com/urfave/cli/v3 v3.17.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
