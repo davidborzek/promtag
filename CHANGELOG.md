@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.3](https://github.com/davidborzek/promtag/compare/v0.1.2...v0.1.3) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/urfave/cli/v3 to v3.17.0 ([#29](https://github.com/davidborzek/promtag/issues/29)) ([f8dbef4](https://github.com/davidborzek/promtag/commit/f8dbef4020c079a65bc5c5e2a3b2faa642e1afd0))
+* **deps:** update module github.com/urfave/cli/v3 to v3.17.1 ([#31](https://github.com/davidborzek/promtag/issues/31)) ([8610c1b](https://github.com/davidborzek/promtag/commit/8610c1bfdc99c7525d13d995a9202ddd7c508544))
+
 ## [0.1.2](https://github.com/davidborzek/promtag/compare/v0.1.1...v0.1.2) (2026-12-25)
 
 
